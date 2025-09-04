@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopee Affiliate Mall</title>
+  <link href="https://unpkg.com/lucide-static/font/lucide.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      color: #333;
+      margin: 0;
+      padding-bottom: 70px; /* space for bottom nav */
+    }
+    header {
+      background: linear-gradient(135deg, #ff5722, #ff7043);
+      color: #fff;
+      padding: 30px 20px 20px;
+      text-align: center;
+      position: relative;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin: 5px 0 15px;
+      font-size: 1rem;
+    }
+    .search-bar {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      background: #fff;
+      border-radius: 25px;
+      padding: 8px 15px;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .search-bar input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+    .search-bar button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #ff5722;
+      font-size: 1.2rem;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+    .section h2 {
+      color: #ff5722;
+      margin-bottom: 15px;
+      font-size: 1.3rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+      color: inherit;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+    .card i {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #ff7043;
+    }
+    .card span {
+      font-weight: bold;
+      font-size: 1rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.85em;
+      color: #777;
+      padding: 20px;
+    }
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #fff;
+      border-top: 1px solid #ddd;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.1);
+    }
+    .bottom-nav a {
+      text-decoration: none;
+      color: #555;
+      text-align: center;
+      font-size: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .bottom-nav a i {
+      font-size: 20px;
+      margin-bottom: 3px;
+      color: #ff5722;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🔥 Shopee Budol Mall</h1>
+    <p>Curated Finds & Mega Deals – All in One Place</p>
+    <form class="search-bar" id="searchForm">
+      <input type="text" id="searchInput" placeholder="Search products...">
+      <button type="submit"><i class="lucide-search"></i></button>
+    </form>
+  </header>
+
+  <div class="container">
+    <div class="section">
+      <h2>Trending Now</h2>
+      <div class="grid">
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="budol_finds"><i class="lucide-search"></i><span>Budol Finds (Search Link)</span></a>
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="99_deals"><i class="lucide-search"></i><span>₱99 Deals (Search Link)</span></a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Tech & Gadgets</h2>
+      <div class="grid">
+        <a href="https://shopee.ph" class="card" data-type="shop" data-name="trusted_gadget"><i class="lucide-monitor"></i><span>Trusted Gadget Shop (Shop Link)</span></a>
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="mechanical_keyboard"><i class="lucide-keyboard"></i><span>Mechanical Keyboard (Search Link)</span></a>
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="wireless_earbuds"><i class="lucide-headphones"></i><span>Wireless Earbuds (Search Link)</span></a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Home & Kitchen</h2>
+      <div class="grid">
+        <a href="https://shopee.ph" class="card" data-type="shop" data-name="kitchen_tools"><i class="lucide-home"></i><span>Kitchen Tools Shop (Shop Link)</span></a>
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="air_fryer"><i class="lucide-microwave"></i><span>Air Fryer (Search Link)</span></a>
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="storage_organizer"><i class="lucide-box"></i><span>Storage Organizer (Search Link)</span></a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Beauty & Lifestyle</h2>
+      <div class="grid">
+        <a href="https://shopee.ph" class="card" data-type="shop" data-name="skincare_flagship"><i class="lucide-sparkles"></i><span>Skincare Flagship Store (Shop Link)</span></a>
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="lip_tint"><i class="lucide-droplet"></i><span>Lip Tint (Search Link)</span></a>
+        <a href="https://shopee.ph" class="card" data-type="search" data-name="serum_set"><i class="lucide-heart"></i><span>Serum Set (Search Link)</span></a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🔥 Flash Deals</h2>
+      <div class="grid">
+        <a href="https://shopee.ph" class="card" data-type="campaign" data-name="flash_deals"><i class="lucide-bolt"></i><span>See All Flash Deals</span></a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>🎉 Campaign Pages</h2>
+      <div class="grid">
+        <a href="https://shopee.ph" class="card" data-type="campaign" data-name="9_9"><i class="lucide-calendar"></i><span>Shopee 9.9 Mega Sale</span></a>
+        <a href="https://shopee.ph" class="card" data-type="campaign" data-name="11_11"><i class="lucide-calendar"></i><span>Shopee 11.11 Big Sale</span></a>
+        <a href="https://shopee.ph" class="card" data-type="campaign" data-name="12_12"><i class="lucide-calendar"></i><span>Shopee 12.12 Grand Sale</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <a href="#"><i class="lucide-home"></i>Home</a>
+    <a href="#"><i class="lucide-bolt"></i>Deals</a>
+    <a href="#"><i class="lucide-grid"></i>Categories</a>
+    <a href="#"><i class="lucide-user"></i>Profile</a>
+  </div>
+
+  <footer>
+    <p>Disclaimer: All links are Shopee affiliate links. I may earn a commission at no extra cost to you.</p>
+  </footer>
+
+  <script>
+    // Handle search redirect with tracking
+    document.getElementById('searchForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const query = document.getElementById('searchInput').value.trim();
+      if(query) {
+        const subId = `search_${encodeURIComponent(query)}`;
+        const campaignId = "search_campaign";
+        const affiliateLink = `https://shopee.ph/search?keyword=${encodeURIComponent(query)}&af_id=YOUR_AFFILIATE_ID&sub_id=${subId}&campaign=${campaignId}`;
+        window.location.href = affiliateLink;
+      }
+    });
+
+    // Auto-tag all affiliate links
+    document.querySelectorAll('a.card').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        const type = this.getAttribute('data-type');
+        const name = this.getAttribute('data-name');
+        const subId = `${type}_${name}`;
+        const campaignId = `${type}_campaign`;
+        const baseUrl = this.getAttribute('href');
+        const affiliateLink = `${baseUrl}?af_id=YOUR_AFFILIATE_ID&sub_id=${subId}&campaign=${campaignId}`;
+        window.location.href = affiliateLink;
+      });
+    });
+  </script>
+</body>
+</html>
